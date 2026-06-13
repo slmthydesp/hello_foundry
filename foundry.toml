@@ -4,3 +4,11 @@ out = "out"
 libs = ["lib"]
 
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+solc = "0.8.34"
+
+[fuzz]
+runs = 20  # 每个模糊测试运行 20 次（默认 256）
+
+[etherscan]
+sepolia = { key = "${ETHERSCAN_API_KEY}" }

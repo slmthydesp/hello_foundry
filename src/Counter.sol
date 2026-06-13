@@ -11,4 +11,12 @@ contract Counter {
     function increment() public {
         number++;
     }
+
+    function increment2() public {
+        number += 2;
+    }
+
+    function increment4() public {
+        number += 4;
+    }
 }
