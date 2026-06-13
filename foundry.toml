@@ -12,3 +12,6 @@ runs = 20  # 每个模糊测试运行 20 次（默认 256）
 
 [etherscan]
 sepolia = { key = "${ETHERSCAN_API_KEY}" }
+
+[rpc_endpoints]
+sepolia = "${SEPOLIA_RPC_URL}"
